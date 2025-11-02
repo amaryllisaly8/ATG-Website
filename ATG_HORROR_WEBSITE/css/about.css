@@ -1,0 +1,224 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+ background-color: #000;
+  color: crimson;
+  line-height: 1.6;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+a {
+  text-decoration: none;
+  color: crimson;
+  transition: 0.3s ease;
+}
+a:hover {
+  color: white;
+}
+ul {
+  list-style: none;
+}
+#top-about{
+   background: url('../images/classmates.jpg') center/cover no-repeat;
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+#top-about-content{
+   position: relative;
+  z-index: 2;
+  color: #fff;
+}
+
+
+#top-about::after{
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.7), #0d0d0d);
+  z-index: 1;
+
+}
+#top-about-content h1 {
+    font-size: 4em;
+  color: white;
+  letter-spacing: 5px;
+  text-shadow: 0 0 10px crimson, 0 0 1px red;
+  animation: flickerTitle 2s infinite alternate;
+  margin-bottom: 20px;
+}
+
+#top-about-content h2 {
+    font-size: 2em;
+    color: white;
+  text-shadow: 0 0 5px crimson, 0 0 1px red;
+  animation: pulseSubtitle 3s infinite ease-in-out;
+}
+html {
+  scroll-behavior: smooth;
+}
+#top-about-content p{
+text-align: center;
+  padding: 40px 0;
+}
+#top-nav-bar{
+   background: linear-gradient(to bottom, rgba(0, 0, 0,1),rgba(0,0,0,0.9), rgba(0, 0, 0, 0.01));
+  position: fixed;
+  width: 100vw;
+  z-index: 1000;
+  padding: 15px 0;
+  height: 180px;
+  right: 0;
+  bottom: 0;
+  top: 0;
+}
+#top-nav-bar ul{
+  display:flex;
+  justify-content: flex-end;
+  margin:43px 0;
+}
+
+#top-nav-bar a:active{
+   color:crimson;
+  font-weight: bold;
+  padding:5px 11px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+nav ul li .links {
+  font-size: 22px;
+  font-weight: bold;
+  padding: 8px 22px;
+  border-radius: 5px;
+}
+
+.home-logo {
+  height:62%;
+  width:auto;
+  max-height: 85px;
+  max-width: 325px;
+  position: absolute;
+  top:17%;
+  right:5.9%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#aboutheading{
+ display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 20px 40px;
+}
+
+.aboutheading h1{
+ font-size: 3em;
+  color: crimson;
+  text-shadow: 0 0 10px crimson;
+  letter-spacing: 3px;
+  animation: flicker 2s infinite alternate;
+}
+#about {
+     display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 20px 40px;
+}
+
+[id^="about-content"] {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  background: #1a1a1a;
+  padding: 30px;
+  border-left: 5px solid crimson;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+[id^="about-content"]:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 30px crimson;
+}
+
+/* Image styling */
+[id^="about-content"] img {
+  width: 280px;
+  height: auto;
+  border-radius: 10px;
+  border: 3px solid crimson;
+  box-shadow: 0 0 15px crimson;
+  transition: transform 0.3s ease-in-out;
+}
+
+[id^="about-content"]:hover img {
+  transform: rotate(-2deg) scale(1.03);
+}
+
+[id$="-wrapper"] {
+  max-width: 800px;
+}
+
+#about-content1, 
+#about-content2,
+#about-content3,
+#about-content4{
+  flex-direction: row;
+  text-align: left;
+}
+
+#home-footer {
+  background: #111;
+  color: #777;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+  border-top: 1px solid #333;
+}
+
+
+
+h2 {
+  font-size: 2em;
+  color: crimson;
+  margin: 0;
+}
+
+h3 {
+  margin: 5px 0;
+  font-weight: 400;
+  color: #ff4c4c;
+}
+
+p {
+  color: #ccc;
+  margin-top: 10px;
+  line-height: 1.6;
+}
